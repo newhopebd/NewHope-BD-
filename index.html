@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NewHope BD™ | Electronics & Gadgets</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(90deg, #0d47a1, #1976d2, #00bcd4);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 50px 20px;
+  text-align: center;
+  background: white;
+}
+
+.btn {
+  display: inline-block;
+  margin: 15px 10px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+
+.btn-whatsapp { background: #25D366; }
+.btn-facebook { background: #1877F2; }
+
+.section {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  max-height: 140px;
+  object-fit: contain;
+}
+
+.price {
+  color: #00c853;
+  font-weight: bold;
+}
+
+.product-section {
+  display: none;
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-section img {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: auto;
+}
+
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>NewHope BD™</h1>
+<p>Electronics & Gadgets Shop</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Your Trusted Electronics & Gadgets Shop</h2>
+<p>Original electronics & modern gadgets at best price.</p>
+
+<a class="btn btn-whatsapp" href="https://wa.me/8801XXXXXXXXX" target="_blank">
+Order on WhatsApp
+</a>
+
+<a class="btn btn-facebook" href="https://www.facebook.com/share/1bUpioiFe2/" target="_blank">
+Visit Facebook Page
+</a>
+</section>
+
+<section class="section" id="products">
+<h3>Featured Products</h3>
+
+<div class="products">
+
+<div class="card" onclick="toggleSection('headphone')">
+<img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+<h4>Wireless Headphone</h4>
+<p class="price">৳2,499</p>
+</div>
+
+<div class="card" onclick="toggleSection('watch')">
+<img src="https://cdn-icons-png.flaticon.com/512/3659/3659899.png">
+<h4>Smart Watch</h4>
+<p class="price">৳1,999</p>
+</div>
+
+<div class="card" onclick="toggleSection('powerbank')">
+<img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png">
+<h4>Power Bank</h4>
+<p class="price">৳1,299</p>
+</div>
+
+</div>
+
+<!-- HEADPHONE SECTION -->
+<div class="product-section" id="headphone">
+<h3>Wireless Headphones</h3>
+<img src="https://images.unsplash.com/photo-1585386959984-a4155223f2c2">
+<p class="price">৳2,499</p>
+<p>Here you can upload your own headphone photos and update price.</p>
+</div>
+
+<!-- SMART WATCH SECTION -->
+<div class="product-section" id="watch">
+<h3>Smart Watches</h3>
+<img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b">
+<p class="price">৳1,999</p>
+<p>Replace image & price anytime.</p>
+</div>
+
+<!-- POWER BANK SECTION -->
+<div class="product-section" id="powerbank">
+<h3>Power Banks</h3>
+<img src="https://images.unsplash.com/photo-1606220838315-056192d5e927">
+<p class="price">৳1,299</p>
+<p>You can upload multiple images here later.</p>
+</div>
+
+</section>
+
+<footer id="contact">
+<p>© 2025 NewHope BD™ | All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleSection(id) {
+  const sections = document.querySelectorAll('.product-section');
+  sections.forEach(sec => {
+    if (sec.id === id) {
+      sec.style.display = sec.style.display === 'block' ? 'none' : 'block';
+    } else {
+      sec.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</body>
+  </html>
